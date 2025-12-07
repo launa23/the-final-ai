@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+ultralytics
+requests
+pydantic
+pillow
+python-multipart
